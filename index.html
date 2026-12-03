@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Farm Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs><pattern id="st" width="140" height="10" patternUnits="userSpaceOnUse" patternTransform="skewX(-20)"><rect width="70" height="10" fill="rgba(255,255,255,.12)"/></pattern></defs></svg>
+<div id="sky" class="fx" style="inset:0"></div><div id="sun"></div>
+<div id="far" class="fx"></div>
+<div id="clouds"></div>
+<div id="mid" class="fx"></div>
+
+<div id="scroller"><div id="world">
+  <div id="fg"></div><div id="dots"></div>
+
+  <!-- ===== START: signpost with your name ===== -->
+  <div class="name"><div class="board">YOUR NAME</div></div>
+  <div class="hint">scroll →</div>
+
+  <!-- ===== WELCOME: edit the text inside each .note ===== -->
+  <div class="sign" style="left:62vw"><div class="note"><h2>🌾 Welcome!</h2>Hi, I'm Your Name. I make things for the web. Keep scrolling to explore the farm.</div></div>
+  <div class="o tree" style="left:98vw"></div>
+
+  <!-- barn -->
+  <svg class="o barn" viewBox="0 0 220 180">
+    <polygon points="30,176 30,84 190,84 190,176" fill="#d6402f"/>
+    <polygon points="190,84 205,92 205,172 190,176" fill="#a82d20"/>
+    <polygon points="14,88 52,34 168,34 206,88" fill="#f4f1ee"/>
+    <polygon points="14,88 52,34 60,38 26,92" fill="#dcd8d4"/>
+    <rect x="14" y="86" width="192" height="8" fill="#fff"/>
+    <rect x="98" y="52" width="26" height="24" rx="12" fill="#b32e20" stroke="#fff" stroke-width="4"/>
+    <rect x="30" y="100" width="160" height="7" fill="#fff"/>
+    <rect x="72" y="112" width="78" height="64" fill="#c9382a" stroke="#fff" stroke-width="5"/>
+    <path d="M75 115L147 173M147 115L75 173" stroke="#fff" stroke-width="5"/>
+  </svg>
+  <div class="sign" style="left:196vw"><div class="note"><h2>🐓 About Me</h2>Write a short bio here: what you do, your skills, and what you love working on.</div></div>
+
+  <!-- windmill -->
+  <svg class="o mill" viewBox="0 0 100 220">
+    <path d="M28 220L44 70M72 220L56 70M34 170H66M38 130H62M42 98H58" stroke="#a5532a" stroke-width="5" fill="none"/>
+    <path d="M30 220L56 70M70 220L44 70" stroke="#a5532a" stroke-width="2.5" fill="none"/>
+    <path d="M50 62L98 56L98 66Z" fill="#c9732f"/>
+    <g class="blades" fill="#e0872f"><rect x="45" y="22" width="10" height="38" rx="3"/><rect x="45" y="22" width="10" height="38" rx="3" transform="rotate(45 50 62)"/><rect x="45" y="22" width="10" height="38" rx="3" transform="rotate(90 50 62)"/><rect x="45" y="22" width="10" height="38" rx="3" transform="rotate(135 50 62)"/><rect x="45" y="22" width="10" height="38" rx="3" transform="rotate(180 50 62)"/><rect x="45" y="22" width="10" height="38" rx="3" transform="rotate(225 50 62)"/><rect x="45" y="22" width="10" height="38" rx="3" transform="rotate(270 50 62)"/><rect x="45" y="22" width="10" height="38" rx="3" transform="rotate(315 50 62)"/><circle cx="50" cy="62" r="6" fill="#7a3d1a"/></g>
+  </svg>
+
+  <!-- ===== PROJECTS ===== -->
+  <div class="sign" style="left:288vw"><div class="note"><h2>🚜 Project One</h2>Short description of your project. <a href="#">View it</a></div></div>
+  <div class="o tree" style="left:326vw"></div>
+  <div class="sign" style="left:346vw"><div class="note"><h2>🌻 Project Two</h2>Another project goes here. <a href="#">View it</a></div></div>
+  <div class="o tree" style="left:390vw"></div>
+
+  <!-- ===== CONTACT ===== -->
+  <div class="sign" style="left:420vw"><div class="note"><h2>📬 Contact</h2>Email: you@example.com<br>Send me a message!</div></div>
+
+  <div class="o plant" style="left:2vw"></div><div class="o plant" style="left:140vw"></div><div class="o plant" style="left:270vw"></div><div class="o plant" style="left:372vw"></div><div class="o plant" style="left:455vw"></div>
+</div></div>
+<div id="bar"><i></i></div>
+<button id="theme" type="button">🌙 / ☀️</button>
+
+<script src="script.js"></script>
+</body>
+</html>
